@@ -1,9 +1,9 @@
 {
  "last_failed_sites": {},
- "last_run": "2026-12-12T20:44:35.947690+00:00",
+ "last_run": "2026-12-13T19:56:19.851288+00:00",
  "last_site_results": {
   "Extra.ge": {
-   "walkingpad_related": 0,
+   "walkingpad_related": 2,
    "z1_c2": 0
   },
   "Megatechnica.ge": {
